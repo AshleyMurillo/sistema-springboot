@@ -25,7 +25,7 @@ public class ProductController {
     private List<Product> products = new ArrayList<>();
 
     public ProductController() {
-        products.add(new Product(1, "Prueba", 200.0));
+        products.add(new Product(1, "Pruebaaaaaaaaaaaa", 200.0));
         products.add(new Product(2, "Laptop", 500.0));
     }
 
